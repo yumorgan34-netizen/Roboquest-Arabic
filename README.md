@@ -25,6 +25,7 @@
 - [التحقق من الحزمة](#التحقق-من-الحزمة)
 - [الإزالة والاستعادة](#الإزالة-والاستعادة)
 - [أسئلة شائعة](#أسئلة-شائعة)
+- [لقطات من اللعبة](#لقطات-من-اللعبة)
 - [حدود التعريب](#حدود-التعريب)
 - [سجل التغييرات](#سجل-التغييرات)
 - [الاعتمادات والحقوق](#الاعتمادات-والحقوق)
@@ -139,6 +140,25 @@ python tools\verify_sha256.py "المسار\إلى\مجلد\الحزمة" --zip 
 | هل تتأثر ملفات الحفظ أو الإنجازات؟ | لا. التعريب يضيف ملف حزمة نصية واحدة إلى `Content\Paks`، ولا يقترب من ملفات الحفظ أو الإنجازات. |
 | هل يعمل مع نسخة Epic أو Game Pass؟ | لا. الحزمة تتحقق من حزمة نسخة Steam المحددة وترفض غيرها بدل أن تتلفها. |
 | لماذا يظهر تنبيه من برنامج الحماية؟ | مثبّتات PyInstaller تُنبّه عليها بعض البرامج زورًا. البصمة في `SHA256SUMS.txt` تتيح لك التحقق من كل ملف قبل التشغيل. |
+
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية وشاشة المخيم</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-dialogue.webp"><img src="docs/screenshots/02-dialogue.webp" width="420"></a><br><sub>الحوارات ونصوص الشخصيات</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-skills.webp"><img src="docs/screenshots/03-skills.webp" width="420"></a><br><sub>بطاقات المهارات وأوصافها</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-upgrades.webp"><img src="docs/screenshots/04-upgrades.webp" width="420"></a><br><sub>اختيار الترقيات بين الجولات</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-class-engineer.webp"><img src="docs/screenshots/05-class-engineer.webp" width="420"></a><br><sub>شاشة فئة المهندس وقدراته</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-class-scout.webp"><img src="docs/screenshots/06-class-scout.webp" width="420"></a><br><sub>شاشة فئة الاستطلاع وقدراته</sub></td>
+</tr>
+</table>
 
 ## حدود التعريب
 
